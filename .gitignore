@@ -1,0 +1,11 @@
+# build outputs / local backups / game data (not redistributable)
+_orig/
+out/
+*.o
+*.dll
+__pycache__/
+*.pyc
+
+# extracted original game text (reference only, not redistributed)
+src/orig/
+src/en/

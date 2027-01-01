@@ -1,0 +1,3 @@
+LIBRARY itabler2
+EXPORTS
+    _CreateTable@0 = CreateTable@0
